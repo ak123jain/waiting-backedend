@@ -1,0 +1,37 @@
+# Node.js dependencies
+node_modules/
+
+# Env files (DO NOT expose credentials)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / Dist output
+dist/
+build/
+coverage/
+
+# IDE/editor stuff
+.vscode/
+.idea/
+*.swp
+
+# Nodemon / debug artifacts
+*.pid
+*.seed
+*.log
+
+# Optional: ignore uploads if using multer
+uploads/
